@@ -106,9 +106,9 @@ checksum = "sha256:e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742
 url = "https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz"
 
 [[tools."npm:@2h2d/new"]]
-version = "0.1.1-alpha.5"
+version = "0.1.1"
 backend = "npm:@2h2d/new"
-specifiers = ["0.1.1-alpha.5"]
+specifiers = ["0.1.1"]
 
 [[tools.shellcheck]]
 version = "0.11.0"
