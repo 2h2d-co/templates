@@ -12,9 +12,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   workflows stage packages with Node.js 26.13.1, which still bundles npm 11.20.0. Both are the
   2026-11-11 Node.js security releases (for example CVE-2026-123863 and CVE-2026-126051).
 - Go CLI projects pin Go 1.27.4, which fixes CVE-2026-97033 to CVE-2026-97043 and CVE-2026-97054.
-- TypeScript, TypeScript CLI, and Pi extension projects pin npm 11.21.2. npm 11.21.0 bundles
+- TypeScript, TypeScript CLI, and Pi extension projects pin npm 11.21.3. npm 11.21.0 bundles
   undici 6.29.0, which has the 2026-10-15 advisories, including GHSA-2m5v-pch6-74hx; npm 11.21.2
-  bundles undici 6.29.1.
+  and 11.21.3 bundle undici 6.29.1.
 
 ### Changed
 
@@ -23,14 +23,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   `openai`, which Pi AI pins exactly, from the release-age gate. Generated `package.json` files no
   longer override undici, because Pi 1.6.0 and later depend on undici 8.12.4.
 - Generated projects pin hk 2.13.0 with hk-config 0.20.0, Betterleaks 1.10.1, jactionlint 2.6.0,
-  and zizmor 1.32.0. Their `pre-commit` hook keeps hk's recommended `fix = true` and
+  and zizmor 1.33.1. Their `pre-commit` hook keeps hk's recommended `fix = true` and
   `stash = "git"`. Hook steps now skip a nested repository that has no hk config of its own.
-- Go CLI projects pin golangci-lint 2.15.0 and GoReleaser 2.20.2, and require
-  golang.org/x/tools 0.52.0 and golang.org/x/vuln 1.9.0 for goimports and govulncheck.
-- TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.3 with
-  Oxlint 1.94.0 and oxlint-tsgolint 7.0.2007, oxfmt 0.79.0, and @types/node 22.20.5.
+- Go CLI projects pin golangci-lint 2.15.0 and GoReleaser 2.20.3, and require
+  golang.org/x/tools 0.53.0 and golang.org/x/vuln 1.10.0 for goimports and govulncheck.
+- TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.4 with
+  Oxlint 1.94.0 and oxlint-tsgolint 7.0.2008, oxfmt 0.79.0, and @types/node 22.20.5.
 - Generated CI, workflow audit, release, and publish workflows install mise 2026.11.8 with
-  mise-action 5.2.9.
+  mise-action 5.3.0.
 
 ## [0.4.0] - 2026-10-27
 

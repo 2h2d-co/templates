@@ -3,10 +3,10 @@ hk = { version = "2.13.0", workflow = "release.yml", postinstall = "hk install -
 betterleaks = "1.10.1"
 cocogitto = "7.0.0"
 jactionlint = "2.6.0"
-zizmor = "1.32.0"
+zizmor = "1.33.1"
 go = "1.27.4"
 golangci-lint = "2.15.0"
-goreleaser = "2.20.2"
+goreleaser = "2.20.3"
 
 [settings]
 lockfile = true
