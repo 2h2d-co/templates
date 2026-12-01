@@ -22,6 +22,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   dependency. Generated `.npmrc` files exempt `@earendil-works/pi-schema`, a new Pi package, and
   `openai`, which Pi AI pins exactly, from the release-age gate. Generated `package.json` files no
   longer override undici, because Pi 1.6.0 and later depend on undici 8.12.4.
+- Generated Pi extension projects run `npm audit --omit=dev` in their check task and CI until a
+  Pi release ships cross-spawn 7.1.2 or later. Pi 1.7.0 pins cross-spawn 7.0.6
+  (GHSA-ghv9-86vm-4v8m) in the Pi development dependency, which fails the full audit. Their
+  `.oxfmtrc.json` leaves `mise.toml` to `mise fmt`, so `npm run fmt` keeps the check task's
+  multi-line array.
 - Generated projects pin hk 2.13.0 with hk-config 0.20.0, Betterleaks 1.10.1, jactionlint 2.6.0,
   and zizmor 1.33.1. Their `pre-commit` hook keeps hk's recommended `fix = true` and
   `stash = "git"`. Hook steps now skip a nested repository that has no hk config of its own.
