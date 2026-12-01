@@ -27,7 +27,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   (GHSA-ghv9-86vm-4v8m) in the Pi development dependency, which fails the full audit. Their
   `.oxfmtrc.json` leaves `mise.toml` to `mise fmt`, so `npm run fmt` keeps the check task's
   multi-line array.
-- Generated projects pin hk 2.13.0 with hk-config 0.20.0, Betterleaks 1.10.1, jactionlint 2.6.0,
+- Generated projects pin hk 2.14.0 with hk-config 0.21.0, Betterleaks 1.10.1, jactionlint 2.6.0,
   and zizmor 1.33.1. Their `pre-commit` hook keeps hk's recommended `fix = true` and
   `stash = "git"`. Hook steps now skip a nested repository that has no hk config of its own.
 - Go CLI projects pin golangci-lint 2.15.0 and GoReleaser 2.20.3, and require
