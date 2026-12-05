@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Generated Pi extension projects include `test/support/usage-log.ts` and its tests. Live tests
+  use it to report the measured tokens and cost of every test and of the whole run, read from
+  each test's Pi session before the session goes away.
+
 ### Security
 
 - TypeScript, TypeScript CLI, and Pi extension projects pin Node.js 22.23.5, and their publish
