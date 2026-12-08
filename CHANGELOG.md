@@ -33,17 +33,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   (GHSA-3924-r96c-gp9w) in the Pi development dependency, which fails the full audit. Their
   `.oxfmtrc.json` leaves `mise.toml` to `mise fmt`, so `npm run fmt` keeps the
   check task's multi-line array.
-- Generated projects pin hk 2.14.0 with hk-config 0.21.0, Betterleaks 1.10.1, jactionlint 2.6.0,
+- Generated projects pin hk 2.15.0 with hk-config 0.22.0, Betterleaks 1.10.1, jactionlint 2.7.0,
   and zizmor 1.33.1. Their `pre-commit` hook keeps hk's recommended `fix = true` and
   `stash = "git"`. Hook steps now skip a nested repository that has no hk config of its own.
 - Go CLI projects pin golangci-lint 2.15.0 and GoReleaser 2.20.3, and require
   golang.org/x/tools 0.53.0 and golang.org/x/vuln 1.10.0 for goimports and govulncheck.
-- TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.7 with
-  Oxlint 1.95.0 and oxlint-tsgolint 7.0.2009, oxfmt 0.80.0, and @types/node 22.20.7.
+- TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.8 with
+  Oxlint 1.96.0 and oxlint-tsgolint 7.0.2009, oxfmt 0.81.0, and @types/node 22.20.7.
 - The generated Pi extension entry point names its unused parameter `_pi` instead of discarding
   it with `void pi;`, which oxlint-tsgolint 7.0.2009 reports under `no-meaningless-void-operator`.
-- Generated CI, workflow audit, release, and publish workflows install mise 2026.11.12 with
-  mise-action 5.3.0.
+- Generated CI, workflow audit, release, and publish workflows install mise 2026.11.16 with
+  mise-action 5.4.0.
 
 ## [0.4.0] - 2026-10-27
 
