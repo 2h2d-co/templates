@@ -26,12 +26,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- Generate Pi extension projects for Pi `>=1.8.0 <1.9.0` with the Pi 1.8.0 development
+- Generate Pi extension projects for Pi `>=1.9.0 <1.10.0` with the Pi 1.9.0 development
   dependency. Generated `.npmrc` files exempt `@earendil-works/pi-schema`, a new Pi package, and
   `openai`, which Pi AI pins exactly, from the release-age gate. Generated `package.json` files no
   longer override undici, because Pi 1.6.0 and later depend on undici 8.12.4.
 - Generated Pi extension projects run `npm audit --omit=dev` in their check task and CI until a
-  Pi release ships minimatch 11.0.10 or later. Pi 1.8.0 pins minimatch 11.0.9
+  Pi release ships minimatch 11.0.10 or later. Pi 1.9.0 pins minimatch 11.0.9
   (GHSA-3924-r96c-gp9w) in the Pi development dependency, which fails the full audit. Their
   `.oxfmtrc.json` leaves `mise.toml` to `mise fmt`, so `npm run fmt` keeps the
   check task's multi-line array.
