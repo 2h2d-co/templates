@@ -14,10 +14,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Security
 
-- TypeScript, TypeScript CLI, and Pi extension projects pin Node.js 22.23.5, and their publish
-  workflows stage packages with Node.js 26.13.1, which still bundles npm 11.20.0. Both are the
-  2026-11-11 Node.js security releases (for example CVE-2026-123863 and CVE-2026-126051).
-- Go CLI projects pin Go 1.27.4, which fixes CVE-2026-97033 to CVE-2026-97043 and CVE-2026-97054.
+- TypeScript, TypeScript CLI, and Pi extension projects pin Node.js 22.24.0, and their publish
+  workflows stage packages with Node.js 26.15.0, which bundles npm 11.21.3. Both are the
+  2026-12-09 Node.js security releases (for example CVE-2026-143941 and CVE-2026-143948).
+- Go CLI projects pin Go 1.27.5, which fixes CVE-2026-97044 to CVE-2026-97053 in net/http,
+  net/http/httputil, mime/multipart, and encoding/json.
 - TypeScript, TypeScript CLI, and Pi extension projects pin npm 11.21.3. npm 11.21.0 bundles
   undici 6.29.0, which has the 2026-10-15 advisories, including GHSA-2m5v-pch6-74hx; npm 11.21.2
   and 11.21.3 bundle undici 6.29.1.
@@ -42,8 +43,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   Oxlint 1.96.0 and oxlint-tsgolint 7.0.2009, oxfmt 0.81.0, and @types/node 22.20.7.
 - The generated Pi extension entry point names its unused parameter `_pi` instead of discarding
   it with `void pi;`, which oxlint-tsgolint 7.0.2009 reports under `no-meaningless-void-operator`.
-- Generated CI, workflow audit, release, and publish workflows install mise 2026.11.16 with
-  mise-action 5.4.0.
+- Generated CI, workflow audit, release, and publish workflows install mise 2026.12.1 with
+  mise-action 5.5.0, and publish workflows set up Node.js with setup-node 7.2.0.
 
 ## [0.4.0] - 2026-10-27
 
