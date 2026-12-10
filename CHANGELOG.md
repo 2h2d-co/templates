@@ -17,8 +17,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - TypeScript, TypeScript CLI, and Pi extension projects pin Node.js 22.24.0, and their publish
   workflows stage packages with Node.js 26.15.0, which bundles npm 11.21.3. Both are the
   2026-12-09 Node.js security releases (for example CVE-2026-143941 and CVE-2026-143948).
-- Go CLI projects pin Go 1.27.5, which fixes CVE-2026-97044 to CVE-2026-97053 in net/http,
-  net/http/httputil, mime/multipart, and encoding/json.
+- Go CLI projects pin Go 1.27.5, which fixes CVE-2026-97044, CVE-2026-97047, CVE-2026-97048,
+  CVE-2026-97049, CVE-2026-97050, and CVE-2026-97053 in net/http, net/http/httputil,
+  mime/multipart, and encoding/json.
 - TypeScript, TypeScript CLI, and Pi extension projects pin npm 11.21.3. npm 11.21.0 bundles
   undici 6.29.0, which has the 2026-10-15 advisories, including GHSA-2m5v-pch6-74hx; npm 11.21.2
   and 11.21.3 bundle undici 6.29.1.
