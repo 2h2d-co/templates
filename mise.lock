@@ -89,21 +89,21 @@ url_api = "https://api.github.com/repos/jdx/jactionlint/releases/assets/80423424
 provenance = "github-attestations"
 
 [[tools.node]]
-version = "22.23.5"
+version = "22.24.0"
 backend = "core:node"
-specifiers = ["22.23.5"]
+specifiers = ["22.24.0"]
 
 [tools.node."platforms.linux-arm64"]
-checksum = "sha256:8bd3dc69eee8f3f226315a80d7d1d4faccf217a4c8fae500168ac2e38f3bdba3"
-url = "https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-arm64.tar.gz"
+checksum = "sha256:c43161714546e5d65752727747aa2cec49248b03429bc26d406a8c1b097cee85"
+url = "https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-arm64.tar.gz"
 
 [tools.node."platforms.linux-x64"]
-checksum = "sha256:c54118104acc524633b5abe106bbf44a53126ec8b4e5fa105cb92b5d7de8a1a1"
-url = "https://nodejs.org/dist/v22.23.5/node-v22.23.5-linux-x64.tar.gz"
+checksum = "sha256:041b90ba23e6cdf953295aa9eb437e4eba1e161eb492d52b63c1860ae428a463"
+url = "https://nodejs.org/dist/v22.24.0/node-v22.24.0-linux-x64.tar.gz"
 
 [tools.node."platforms.macos-arm64"]
-checksum = "sha256:e7131995759b61a0170b646010d2ad35a5d37b4cb0d471f3e8317eac6f742f3d"
-url = "https://nodejs.org/dist/v22.23.5/node-v22.23.5-darwin-arm64.tar.gz"
+checksum = "sha256:3c50870c74752340f1413be9b5005f1b1d71dbbe8e1a890a9425568614a75b5b"
+url = "https://nodejs.org/dist/v22.24.0/node-v22.24.0-darwin-arm64.tar.gz"
 
 [[tools."npm:@2h2d/new"]]
 version = "0.1.1"
@@ -111,44 +111,50 @@ backend = "npm:@2h2d/new"
 specifiers = ["0.1.1"]
 
 [[tools.shellcheck]]
-version = "0.11.0"
+version = "0.12.0"
 backend = "aqua:koalaman/shellcheck"
-specifiers = ["0.11.0"]
+specifiers = ["0.12.0"]
 
 [tools.shellcheck."platforms.linux-arm64"]
-checksum = "sha256:12b331c1d2db6b9eb13cfca64306b1b157a86eb69db83023e261eaa7e7c14588"
-url = "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.aarch64.tar.xz"
-url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/279056934"
+checksum = "sha256:ce1d8583a588c1065afc6808ee2d80746d463228323281e625300b3c5df35491"
+checksum_source = "mise-versions"
+url = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.aarch64.tar.xz"
+url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/825569078"
 
 [tools.shellcheck."platforms.linux-x64"]
-checksum = "sha256:8c3be12b05d5c177a04c29e3c78ce89ac86f1595681cab149b65b97c4e227198"
-url = "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.linux.x86_64.tar.xz"
-url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/279056942"
+checksum = "sha256:28827970d4166f58329182a0593f506ea54b40e34f18414ff43392baff9dc754"
+checksum_source = "mise-versions"
+url = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.linux.x86_64.tar.xz"
+url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/825569156"
 
 [tools.shellcheck."platforms.macos-arm64"]
-checksum = "sha256:56affdd8de5527894dca6dc3d7e0a99a873b0f004d7aabc30ae407d3f48b0a79"
-url = "https://github.com/koalaman/shellcheck/releases/download/v0.11.0/shellcheck-v0.11.0.darwin.aarch64.tar.xz"
-url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/279056932"
+checksum = "sha256:4ea9ce683eb2a3350fb87940161b0c2c15e5d98dff3f410860401c9c9664c11a"
+checksum_source = "mise-versions"
+url = "https://github.com/koalaman/shellcheck/releases/download/v0.12.0/shellcheck-v0.12.0.darwin.aarch64.tar.xz"
+url_api = "https://api.github.com/repos/koalaman/shellcheck/releases/assets/825569010"
 
 [[tools.shfmt]]
-version = "3.14.1"
+version = "3.15.0"
 backend = "aqua:mvdan/sh"
-specifiers = ["3.14.1"]
+specifiers = ["3.15.0"]
 
 [tools.shfmt."platforms.linux-arm64"]
-checksum = "sha256:5f2db09dae91fca848f7adbdd014632e921a383863a2ad7e0450ad3aba0c6489"
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_arm64"
-url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/547320869"
+checksum = "sha256:80d76b688845a088c186a33842ab92678de473535e8c4a52a8777d0c69bd435a"
+checksum_source = "mise-versions"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_arm64"
+url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/817761931"
 
 [tools.shfmt."platforms.linux-x64"]
-checksum = "sha256:76e77641faa025814b77f153b29796b8e6fa2fca03e0c76a691608b86c7ea7bf"
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_amd64"
-url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/547320883"
+checksum = "sha256:f2492d84c0608cccadabf7b1f94f0b669352f17c5d19ecac5f1418b6835f5e41"
+checksum_source = "mise-versions"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_amd64"
+url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/817762022"
 
 [tools.shfmt."platforms.macos-arm64"]
-checksum = "sha256:b7c872db63553ccffc7253aba3ed7d4885a27d83f1ba567b1138c6315a5847e5"
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_darwin_arm64"
-url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/547320930"
+checksum = "sha256:f47c095e05b61181986ae2043ff5025b6b7232ac194a75f519ab3f8e364653a9"
+checksum_source = "mise-versions"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_darwin_arm64"
+url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/817762072"
 
 [[tools.zizmor]]
 version = "1.33.1"
