@@ -6,7 +6,7 @@ jactionlint = "2.7.1"
 zizmor = "1.33.1"
 go = "1.27.5"
 golangci-lint = "2.15.0"
-goreleaser = "2.20.3"
+goreleaser = "2.20.6"
 
 [settings]
 lockfile = true

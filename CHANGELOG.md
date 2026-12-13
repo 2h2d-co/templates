@@ -23,6 +23,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - TypeScript, TypeScript CLI, and Pi extension projects pin npm 11.21.3. npm 11.21.0 bundles
   undici 6.29.0, which has the 2026-10-15 advisories, including GHSA-2m5v-pch6-74hx; npm 11.21.2
   and 11.21.3 bundle undici 6.29.1.
+- Go CLI projects pin GoReleaser 2.20.6, which fixes the log redaction advisories
+  GHSA-9r5f-rcwj-xjr9, GHSA-79fr-fm79-p6hc, and GHSA-5gw7-cgm7-rvfg.
 
 ### Changed
 
@@ -38,7 +40,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Generated projects pin hk 2.15.0 with hk-config 0.22.0, Betterleaks 1.10.1, jactionlint 2.7.1,
   and zizmor 1.33.1. Their `pre-commit` hook keeps hk's recommended `fix = true` and
   `stash = "git"`. Hook steps now skip a nested repository that has no hk config of its own.
-- Go CLI projects pin golangci-lint 2.15.0 and GoReleaser 2.20.3, and require
+- Go CLI projects pin golangci-lint 2.15.0 and GoReleaser 2.20.6, and require
   golang.org/x/tools 0.53.0 and golang.org/x/vuln 1.10.0 for goimports and govulncheck.
 - TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.8 with
   Oxlint 1.96.0 and oxlint-tsgolint 7.0.2009, oxfmt 0.81.0, and @types/node 22.20.7.
