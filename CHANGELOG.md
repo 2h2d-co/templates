@@ -44,7 +44,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   and zizmor 1.33.1. Their `pre-commit` hook keeps hk's recommended `fix = true` and
   `stash = "git"`. Hook steps now skip a nested repository that has no hk config of its own.
 - Go CLI projects pin golangci-lint 2.16.0 and GoReleaser 2.20.6, and require
-  golang.org/x/tools 0.54.0 and golang.org/x/vuln 1.10.0 for goimports and govulncheck.
+  golang.org/x/tools 0.54.0 and golang.org/x/vuln 1.11.0 for goimports and govulncheck.
 - TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.9 with
   Oxlint 1.97.0 and oxlint-tsgolint 7.0.2009, oxfmt 0.82.0, and @types/node 22.20.8.
 - The generated Pi extension entry point names its unused parameter `_pi` instead of discarding
