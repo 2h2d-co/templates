@@ -45,12 +45,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   `stash = "git"`. Hook steps now skip a nested repository that has no hk config of its own.
 - Go CLI projects pin golangci-lint 2.16.0 and GoReleaser 2.20.6, and require
   golang.org/x/tools 0.54.0 and golang.org/x/vuln 1.11.0 for goimports and govulncheck.
-- TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.9 with
-  Oxlint 1.97.0 and oxlint-tsgolint 7.0.2009, oxfmt 0.82.0, and @types/node 22.20.8.
+- TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.10 with
+  Oxlint 1.98.0 and oxlint-tsgolint 7.0.2009, oxfmt 0.83.0, and @types/node 22.20.8.
 - The generated Pi extension entry point names its unused parameter `_pi` instead of discarding
   it with `void pi;`, which oxlint-tsgolint 7.0.2009 reports under `no-meaningless-void-operator`.
 - Generated CI, workflow audit, release, and publish workflows install mise 2026.12.6 with
-  mise-action 5.6.0, and publish workflows set up Node.js with setup-node 7.2.0.
+  mise-action 5.6.1, and publish workflows set up Node.js with setup-node 7.2.0.
 
 ## [0.4.0] - 2026-10-27
 
