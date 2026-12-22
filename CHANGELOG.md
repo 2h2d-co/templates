@@ -31,14 +31,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- Generate Pi extension projects for Pi `>=1.10.0 <1.11.0` with the Pi 1.10.0 development
+- Generate Pi extension projects for Pi `>=1.11.0 <1.12.0` with the Pi 1.11.0 development
   dependency. Generated `.npmrc` files exempt `@earendil-works/pi-schema`, a new Pi package, and
   `openai`, which Pi AI pins exactly, from the release-age gate. Generated `package.json` files no
   longer override undici, because Pi 1.6.0 and later depend on undici 8.12.4.
 - Generated Pi extension projects run `npm audit --omit=dev` in their check task and CI until a
-  Pi release ships minimatch 11.0.10 or later. Pi 1.10.0 pins minimatch 11.0.9
-  (GHSA-3924-r96c-gp9w) in the Pi development dependency, which fails the full audit. Their
-  `.oxfmtrc.json` leaves `mise.toml` to `mise fmt`, so `npm run fmt` keeps the
+  Pi release ships a patched `semver`. Pi 1.11.0 updated `minimatch` to 11.0.13, but still pins
+  `semver` 7.8.5 (GHSA-rfgr-cjwv-66j6) in the Pi development dependency, which fails the full
+  audit. Their `.oxfmtrc.json` leaves `mise.toml` to `mise fmt`, so `npm run fmt` keeps the
   check task's multi-line array.
 - Generated projects pin hk 2.16.0 with hk-config 0.23.0, Betterleaks 1.10.1, jactionlint 2.7.2,
   and zizmor 1.33.1. Their `pre-commit` hook keeps hk's recommended `fix = true` and
