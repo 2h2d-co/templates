@@ -25,9 +25,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   and 11.21.3 bundle undici 6.29.1.
 - Go CLI projects pin GoReleaser 2.20.6, which fixes the log redaction advisories
   GHSA-9r5f-rcwj-xjr9, GHSA-79fr-fm79-p6hc, and GHSA-5gw7-cgm7-rvfg.
-- Generated projects pin jactionlint 2.7.2, which is built with Go 1.27.5. jactionlint 2.7.1 was
-  built with Go 1.27.4 and carries GO-2026-7037, GO-2026-7038, GO-2026-7039, GO-2026-7049,
-  GO-2026-7051, and GO-2026-7052.
 
 ### Changed
 
@@ -37,8 +34,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   longer override undici, because Pi 1.6.0 and later depend on undici 8.12.4.
 - Generated Pi extension projects leave `mise.toml` to `mise fmt` in their `.oxfmtrc.json`, so
   `npm run fmt` does not change it.
-- Generated projects pin hk 2.18.0 with hk-config 0.23.0, Betterleaks 1.10.1, jactionlint 2.7.2,
-  and zizmor 1.33.1. Their `pre-commit` hook keeps hk's recommended `fix = true` and
+- Generated projects pin hk 2.18.0 with hk-config 0.24.0, Betterleaks 2.0.3, arbitre 3.1.0 (the
+  renamed jactionlint 3), and zizmor 1.33.1. Secret scans never contact credential providers. Their `pre-commit` hook keeps hk's recommended `fix = true` and
   `stash = "git"`. Hook steps now skip a nested repository that has no hk config of its own.
 - Go CLI projects pin golangci-lint 2.16.0 and GoReleaser 2.20.6, and require
   golang.org/x/tools 0.54.0 and golang.org/x/vuln 1.11.0 for goimports and govulncheck.
