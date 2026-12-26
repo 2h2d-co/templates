@@ -14,15 +14,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Security
 
-- TypeScript, TypeScript CLI, and Pi extension projects pin Node.js 22.24.0, and their publish
-  workflows stage packages with Node.js 26.15.1, which bundles npm 11.21.3. Both include the
+- TypeScript, TypeScript CLI, and Pi extension projects pin Node.js 26.15.1, and their publish
+  workflows stage packages with it and its bundled npm 11.21.3. It includes the
   2026-12-09 Node.js security fixes (for example CVE-2026-143941 and CVE-2026-143948).
 - Go CLI projects pin Go 1.27.5, which fixes CVE-2026-97044, CVE-2026-97047, CVE-2026-97048,
   CVE-2026-97049, CVE-2026-97050, and CVE-2026-97053 in net/http, net/http/httputil,
   mime/multipart, and encoding/json.
-- TypeScript, TypeScript CLI, and Pi extension projects pin npm 11.21.3. npm 11.21.0 bundles
-  undici 6.29.0, which has the 2026-10-15 advisories, including GHSA-2m5v-pch6-74hx; npm 11.21.2
-  and 11.21.3 bundle undici 6.29.1.
+- TypeScript, TypeScript CLI, and Pi extension projects pin npm 12.2.3 and read its
+  `npm pack --json` output, which is an object keyed by package name.
 - Go CLI projects pin GoReleaser 2.20.6, which fixes the log redaction advisories
   GHSA-9r5f-rcwj-xjr9, GHSA-79fr-fm79-p6hc, and GHSA-5gw7-cgm7-rvfg.
 
@@ -41,7 +40,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   golang.org/x/tools 0.54.0 and golang.org/x/vuln 1.11.0 for goimports and govulncheck.
 - TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.11 with
   Oxlint 1.98.0 and oxlint-tsgolint 7.1.2000, @2h2d/ts-config 0.0.2 with TypeScript 7.1.2, oxfmt
-  0.83.0, and @types/node 22.20.8.
+  0.83.0, and @types/node 26.6.12.
 - The generated Pi extension entry point names its unused parameter `_pi` instead of discarding
   it with `void pi;`, which oxlint-tsgolint 7.0.2009 reports under `no-meaningless-void-operator`.
 - Generated CI, workflow audit, release, and publish workflows install mise 2026.12.10 with
