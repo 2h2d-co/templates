@@ -15,8 +15,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Security
 
 - TypeScript, TypeScript CLI, and Pi extension projects pin Node.js 22.24.0, and their publish
-  workflows stage packages with Node.js 26.15.0, which bundles npm 11.21.3. Both are the
-  2026-12-09 Node.js security releases (for example CVE-2026-143941 and CVE-2026-143948).
+  workflows stage packages with Node.js 26.15.1, which bundles npm 11.21.3. Both include the
+  2026-12-09 Node.js security fixes (for example CVE-2026-143941 and CVE-2026-143948).
 - Go CLI projects pin Go 1.27.5, which fixes CVE-2026-97044, CVE-2026-97047, CVE-2026-97048,
   CVE-2026-97049, CVE-2026-97050, and CVE-2026-97053 in net/http, net/http/httputil,
   mime/multipart, and encoding/json.
@@ -31,26 +31,24 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- Generate Pi extension projects for Pi `>=1.11.0 <1.12.0` with the Pi 1.11.0 development
+- Generate Pi extension projects for Pi `>=1.12.0 <1.13.0` with the Pi 1.12.0 development
   dependency. Generated `.npmrc` files exempt `@earendil-works/pi-schema`, a new Pi package, and
   `openai`, which Pi AI pins exactly, from the release-age gate. Generated `package.json` files no
   longer override undici, because Pi 1.6.0 and later depend on undici 8.12.4.
-- Generated Pi extension projects run `npm audit --omit=dev` in their check task and CI until a
-  Pi release ships a patched `semver`. Pi 1.11.0 updated `minimatch` to 11.0.13, but still pins
-  `semver` 7.8.5 (GHSA-rfgr-cjwv-66j6) in the Pi development dependency, which fails the full
-  audit. Their `.oxfmtrc.json` leaves `mise.toml` to `mise fmt`, so `npm run fmt` keeps the
-  check task's multi-line array.
-- Generated projects pin hk 2.16.0 with hk-config 0.23.0, Betterleaks 1.10.1, jactionlint 2.7.2,
+- Generated Pi extension projects leave `mise.toml` to `mise fmt` in their `.oxfmtrc.json`, so
+  `npm run fmt` does not change it.
+- Generated projects pin hk 2.18.0 with hk-config 0.23.0, Betterleaks 1.10.1, jactionlint 2.7.2,
   and zizmor 1.33.1. Their `pre-commit` hook keeps hk's recommended `fix = true` and
   `stash = "git"`. Hook steps now skip a nested repository that has no hk config of its own.
 - Go CLI projects pin golangci-lint 2.16.0 and GoReleaser 2.20.6, and require
   golang.org/x/tools 0.54.0 and golang.org/x/vuln 1.11.0 for goimports and govulncheck.
-- TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.10 with
-  Oxlint 1.98.0 and oxlint-tsgolint 7.0.2009, oxfmt 0.83.0, and @types/node 22.20.8.
+- TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.11 with
+  Oxlint 1.98.0 and oxlint-tsgolint 7.1.2000, @2h2d/ts-config 0.0.2 with TypeScript 7.1.2, oxfmt
+  0.83.0, and @types/node 22.20.8.
 - The generated Pi extension entry point names its unused parameter `_pi` instead of discarding
   it with `void pi;`, which oxlint-tsgolint 7.0.2009 reports under `no-meaningless-void-operator`.
-- Generated CI, workflow audit, release, and publish workflows install mise 2026.12.6 with
-  mise-action 5.6.1, and publish workflows set up Node.js with setup-node 7.2.0.
+- Generated CI, workflow audit, release, and publish workflows install mise 2026.12.10 with
+  mise-action 5.6.2, and publish workflows set up Node.js with setup-node 7.2.0.
 
 ## [0.4.0] - 2026-10-27
 
