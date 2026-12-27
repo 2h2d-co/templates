@@ -22,6 +22,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   mime/multipart, and encoding/json.
 - TypeScript, TypeScript CLI, and Pi extension projects pin npm 12.2.3 and read its
   `npm pack --json` output, which is an object keyed by package name.
+- TypeScript, TypeScript CLI, and Pi extension projects support Node.js 22.19.0 or newer and also run
+  their tests on Node.js 24.24.0 and 22.24.0, in `mise run check` and CI.
 - Go CLI projects pin GoReleaser 2.20.6, which fixes the log redaction advisories
   GHSA-9r5f-rcwj-xjr9, GHSA-79fr-fm79-p6hc, and GHSA-5gw7-cgm7-rvfg.
 
