@@ -24,7 +24,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   `npm pack --json` output, which is an object keyed by package name.
 - TypeScript, TypeScript CLI, and Pi extension projects support Node.js 22.19.0 or newer and also run
   their tests on Node.js 24.24.0 and 22.24.0, in `mise run check` and CI.
-- Go CLI projects pin GoReleaser 2.20.6, which fixes the log redaction advisories
+- Go CLI projects pin GoReleaser 2.20.7, built with Go 1.27.5. It includes the fixes for
   GHSA-9r5f-rcwj-xjr9, GHSA-79fr-fm79-p6hc, and GHSA-5gw7-cgm7-rvfg.
 - Generated workflows install mise 2026.12.20, which fixes GHSA-88vw-p7pp-r9v8 and
   GHSA-6mpx-394w-6p3x.
@@ -40,7 +40,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Generated projects pin hk 2.18.0 with hk-config 0.24.0, Betterleaks 2.0.3, arbitre 3.1.0 (the
   renamed jactionlint 3), and zizmor 1.33.1. Secret scans never contact credential providers. Their `pre-commit` hook keeps hk's recommended `fix = true` and
   `stash = "git"`. Hook steps now skip a nested repository that has no hk config of its own.
-- Go CLI projects pin golangci-lint 2.16.0 and GoReleaser 2.20.6, and require
+- Go CLI projects pin golangci-lint 2.16.0 and GoReleaser 2.20.7, and require
   golang.org/x/tools 0.54.0 and golang.org/x/vuln 1.11.0 for goimports and govulncheck.
 - TypeScript, TypeScript CLI, and Pi extension projects generate @2h2d/oxlint-config 0.1.11 with
   Oxlint 1.98.0 and oxlint-tsgolint 7.1.2000, @2h2d/ts-config 0.0.2 with TypeScript 7.1.2, oxfmt

@@ -6,7 +6,7 @@ cocogitto = "7.0.0"
 zizmor = "1.33.1"
 go = "1.27.5"
 golangci-lint = "2.16.0"
-goreleaser = "2.20.6"
+goreleaser = "2.20.7"
 
 [settings]
 lockfile = true
