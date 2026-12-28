@@ -26,6 +26,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   their tests on Node.js 24.24.0 and 22.24.0, in `mise run check` and CI.
 - Go CLI projects pin GoReleaser 2.20.6, which fixes the log redaction advisories
   GHSA-9r5f-rcwj-xjr9, GHSA-79fr-fm79-p6hc, and GHSA-5gw7-cgm7-rvfg.
+- Generated workflows install mise 2026.12.20, which fixes GHSA-88vw-p7pp-r9v8 and
+  GHSA-6mpx-394w-6p3x.
 
 ### Changed
 
@@ -45,7 +47,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   0.83.0, and @types/node 26.6.12.
 - The generated Pi extension entry point names its unused parameter `_pi` instead of discarding
   it with `void pi;`, which oxlint-tsgolint 7.0.2009 reports under `no-meaningless-void-operator`.
-- Generated CI, workflow audit, release, and publish workflows install mise 2026.12.10 with
+- Generated CI, workflow audit, release, and publish workflows install mise 2026.12.20 with
   mise-action 5.6.2, and publish workflows set up Node.js with setup-node 7.2.0.
 
 ## [0.4.0] - 2026-10-27
